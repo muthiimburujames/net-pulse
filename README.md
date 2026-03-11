@@ -24,7 +24,8 @@ A real-time internet quality monitor that runs entirely on your local machine an
 
 > Dashboard running in browser at `http://localhost:5555`
 
-*Add a screenshot here after your first run — it makes a big difference on GitHub.*
+<img width="1966" height="1952" alt="FireShot Capture 013 - NET PULSE — Internet Monitor -  localhost" src="https://github.com/user-attachments/assets/baf72cb4-f5e2-4f31-9d52-73fce7a7bef8" />
+
 
 ---
 
